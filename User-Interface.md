@@ -11,7 +11,8 @@ The top half of the screen will be a grid that pulses like a submarine radar, wi
 
 ***
 ## IN-GAME MENU
-* options
+This menu will be a button in one of the corners and once pressed will slide out to show the two buttons;
+* options 
 * exit
 ***
 
