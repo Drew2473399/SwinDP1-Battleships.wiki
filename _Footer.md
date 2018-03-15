@@ -1,1 +1,1 @@
-Written and designed by Savannah Ferguson, 100912590.
+Written by Team 3.
