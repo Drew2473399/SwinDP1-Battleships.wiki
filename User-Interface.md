@@ -2,7 +2,8 @@
 bright blue ocean background with White text layer over the top for the Title and black icons for the menu buttons.
 ![Battleship Main menu screen](https://i.imgur.com/2wF2Dfz.jpg)
 ### -Options
-
+same as the main menu with the bright blue background and white Title and black icons.
+![Options Screen](https://i.imgur.com/z8rAIvf.jpg) 
 ***
 ## HUD
 The top half of the screen will be a grid that pulses like a submarine radar, with Red coloured crosses for a hit on the opponent  and the same colour as the grid for miss (green is the traditional radar colour).
