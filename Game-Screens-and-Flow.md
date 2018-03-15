@@ -18,7 +18,7 @@ From the Intro screen, there is an option to either play the game or check the o
 
 The options screen is optimised for simple visual controls to control the sound and music separately. This can also be controlled from the game. 
 
-##Play Screen.
+## Play Screen.
 
 The playscreen has a simple overlay of your grid on one side, and the grid you're guessing on on the other. A short bit of text tells you who's turn it currently is. A cog takes you to the options screen.
 
