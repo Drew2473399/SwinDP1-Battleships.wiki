@@ -1,5 +1,5 @@
 ## MAIN MENU
-bright blue ocean background with black text layer over the top.
+bright blue ocean background with White text layer over the top for the Title and black icons for the menu buttons.
 ![Battleship Main menu screen](https://i.imgur.com/2wF2Dfz.jpg)
 ### -Options
 
