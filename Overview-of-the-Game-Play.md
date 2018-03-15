@@ -1,4 +1,4 @@
-_**# Story Description:**_
+******** _**# Story Description:**_********
         Many warships sail the seas, some pirates, others marine vessels.
 Your task is to sail the seas, find these ships and SINK THEM!
 
