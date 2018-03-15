@@ -1,7 +1,7 @@
 ## MAIN MENU
-Minimalistic and Cartoony style. 
+bright blue ocean background with black text layer over the top
 ### -Options
-//what the main menu will look like go into detail and look for concept images
+
 ***
 ## HUD
 The top half of the screen will be a grid that pulses like a submarine radar, with Red coloured crosses for a hit on the opponent  and the same colour as the grid for miss (green is the traditional radar colour)
