@@ -1,5 +1,3 @@
-'''A very short description of the story, target platform, visual style and audio style.'''
-
 _**# Story Description:**_
 Many warships sail the seas, some pirates, others marine vessels.
 Your task is to sail the seas, find these ships and SINK THEM!
@@ -17,6 +15,6 @@ Simple 2d minimalist style
 ***
 
 _**# Audio Style:**_
-Barley audible, low moans and groans
+Sea shanties and relaxing sound cues/effects
 
 ***
