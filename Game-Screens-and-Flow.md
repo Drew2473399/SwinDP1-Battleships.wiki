@@ -23,3 +23,7 @@ The options screen is optimised for simple visual controls to control the sound 
 
  in-game, high-score,
 closing credits, etc
+
+
+***
+Battleship example grid from http://datagenetics.com/blog/december32011/index.html
