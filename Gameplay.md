@@ -1,3 +1,2 @@
-# Title
-## Subheading
-### Subsubheading
+# Gameplay
+## Rules
