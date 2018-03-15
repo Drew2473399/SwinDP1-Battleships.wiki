@@ -6,8 +6,8 @@ This is a brief design document for the game Battleship written for pass task 3.
 * Dylan McIntosh		2091240
 * Savannah Ferguson	100912590
 ## Contents
-1. Overview of Gameplay
-2. Game Screens and Flow
-3. User Interface
-4. Gameplay
-5. Assets
+1. [Overview of Gameplay](https://github.com/cixwow/SwinDP1-Battleships/wiki/Assets)
+2. [Game Screens and Flow](https://github.com/cixwow/SwinDP1-Battleships/wiki/Game-Screens-and-Flow)
+3. [User Interface](https://github.com/cixwow/SwinDP1-Battleships/wiki/User-Interface)
+4. [Gameplay](https://github.com/cixwow/SwinDP1-Battleships/wiki/Gameplay)
+5. [Assets](https://github.com/cixwow/SwinDP1-Battleships/wiki/Assets)
