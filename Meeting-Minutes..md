@@ -14,7 +14,7 @@
 
 **Group:** Group 3.
 
-**Student ID’s: 	**
+** Student ID’s: 	**
 
 Savannah Ferguson -- 100912590
 
@@ -36,10 +36,10 @@ team members? **Sav**
 * (D2) Which team member will create Toggl team project and invite
 other team members (using email addresses)? **Dylan**
 
-*(D3) Which team member is responsible for adding the VB.Net code
+* (D3) Which team member is responsible for adding the VB.Net code
 base to the project github? **Drew**
 
-*(D4) Which team members (can be one or two) are responsible for
+* (D4) Which team members (can be one or two) are responsible for
 researching tools that can be used to convert VB code to C# code? **Dylan and Brock**
 
 * (D5) Which team member is responsible for researching a suitable
@@ -85,6 +85,7 @@ available and how useful it is? **Drew**
 * Sav started D7.
 * Sav discovered mac issues with the files and is attempting to fix it.
 * Brock and Dylan are working on a research googledoc and attempting to convert files.
+
 _*** So, they uploaded the wrong file and this is the finished file we have, so most of our tasks are now redundant until we have the proper file next week.**_
 
 * Group is working on documentation instead now, and everything that doesn’t involve the code.
