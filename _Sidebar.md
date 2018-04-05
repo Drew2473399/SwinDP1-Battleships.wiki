@@ -9,3 +9,4 @@
 * [How to Convert Code](https://github.com/cixwow/SwinDP1-Battleships/wiki/VB-Conversion)
 * [Coding Standards](https://github.com/cixwow/SwinDP1-Battleships/wiki/Coding-Standards)
 * [Functional issues](https://github.com/cixwow/SwinDP1-Battleships/wiki/Functional-issues)
+* [Redundant Files](https://github.com/cixwow/SwinDP1-Battleships/wiki/Redundant-Files)
