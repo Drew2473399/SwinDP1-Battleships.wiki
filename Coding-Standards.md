@@ -8,8 +8,8 @@ programming our battleship game.
 ### Using capital Letter for Method Names; 
 `ThisIsAMethodName `
 ### Curlybraces on the line below the method name and parameter
-`ThisIsAMethodName(parameter)
-{
-}`
+    ThisIsAMethodName(parameter)
+    {
+    }
 ### If we use global variables they will be entirely capital 
 `THISISAGLOBALVARIABLE` 
