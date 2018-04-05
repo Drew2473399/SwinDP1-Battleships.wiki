@@ -22,4 +22,4 @@ begins with a capital letter, with no intervening spaces or punctuation.
     THIS_IS_A_GLOBAL_VARIABLE
 
 ### source;
-    [Microsoft coding ](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+[Microsoft coding ](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
