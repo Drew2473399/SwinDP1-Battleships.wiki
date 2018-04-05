@@ -8,4 +8,4 @@ There might be an issue with board verification during setup. (Pressing play wil
 
 If you shoot the same square twice, your shots will go up, but your turn continues.
 
-Can’t move ship with arrow keys like the code says you can!
+Can’t orient ship with arrow keys like the code says you can!
