@@ -4,3 +4,4 @@
 * [User Interface](https://github.com/cixwow/SwinDP1-Battleships/wiki/User-Interface)
 * [Gameplay](https://github.com/cixwow/SwinDP1-Battleships/wiki/Gameplay)
 * [Assets](https://github.com/cixwow/SwinDP1-Battleships/wiki/Assets)
+* [File Names and Descriptions](https://github.com/cixwow/SwinDP1-Battleships/wiki/File-Description)
