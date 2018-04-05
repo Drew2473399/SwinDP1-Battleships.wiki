@@ -5,3 +5,4 @@
 * [Gameplay](https://github.com/cixwow/SwinDP1-Battleships/wiki/Gameplay)
 * [Assets](https://github.com/cixwow/SwinDP1-Battleships/wiki/Assets)
 * [File Names and Descriptions](https://github.com/cixwow/SwinDP1-Battleships/wiki/File-Description)
+* [Extension Ideas](https://github.com/cixwow/SwinDP1-Battleships/wiki/Extension-Ideas)
