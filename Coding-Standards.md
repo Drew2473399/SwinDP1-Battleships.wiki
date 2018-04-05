@@ -21,5 +21,5 @@ begins with a capital letter, with no intervening spaces or punctuation.
 ### If we use global variables they will be done using all capital letters and underscores
     THIS_IS_A_GLOBAL_VARIABLE
 
-all found on Microsoft coding standards website.
-[coding standards Microsoft](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+### source;
+    [Microsoft coding ](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
