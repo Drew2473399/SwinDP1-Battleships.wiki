@@ -8,3 +8,4 @@
 * [Extension Ideas](https://github.com/cixwow/SwinDP1-Battleships/wiki/Extension-Ideas)
 * [How to Convert Code](https://github.com/cixwow/SwinDP1-Battleships/wiki/VB-Conversion)
 * [Coding Standards](https://github.com/cixwow/SwinDP1-Battleships/wiki/Coding-Standards)
+* [Functional issues](https://github.com/cixwow/SwinDP1-Battleships/wiki/Functional-issues)
