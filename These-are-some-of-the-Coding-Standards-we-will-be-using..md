@@ -1,6 +1,7 @@
 These are the coding standards and examples, that our team will be adhering to when
-programming our battleship game. 
-###Using camel casing for every variable; 
+programming our battleship game.
+
+### Using camel casing for every variable; 
 thisIsANormalVariable 
 ### Using an underscore for private variables;
 _thisIsAPrivateVariable 
