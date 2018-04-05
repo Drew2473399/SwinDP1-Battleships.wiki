@@ -11,5 +11,5 @@ programming our battleship game.
     ThisIsAMethodName(parameter)
     {
     }
-### If we use global variables they will be done incorrectly
-    THISISAGLOBALVARIABLE
+### If we use global variables they will be done using all capital letters and underscores
+    THIS_IS_A_GLOBAL_VARIABLE
