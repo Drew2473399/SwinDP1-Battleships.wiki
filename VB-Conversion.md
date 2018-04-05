@@ -1,8 +1,7 @@
 # Conversion Tools
-To convert code from the VB Base standard to C# standard we can use the following websites:
+To convert code from the VB Base standard to C# standard we can use the following website.
 
 https://www.carlosag.net/tools/codetranslator/
-http://converter.telerik.com/
 
 ## How to Convert
 1. To convert VB Code, you can upload the file you want converted or copy and paste the lines.
@@ -10,3 +9,6 @@ http://converter.telerik.com/
 3. Once this is done the website will display the VB code you wish to be changed.
 4. Underneath, is the code converted to C#. 
 5. From here you can copy the code and paste into a local file.
+
+
+Visualstudios tool Convert.NET **doesn't work**
