@@ -15,3 +15,4 @@ This is a brief design document for the game Battleship written for pass task 3.
 6. [File Names and Descriptions](https://github.com/cixwow/SwinDP1-Battleships/wiki/File-Description)
 7. [Extension Ideas](https://github.com/cixwow/SwinDP1-Battleships/wiki/Extension-Ideas)
 8. [How to Convert Code](https://github.com/cixwow/SwinDP1-Battleships/wiki/VB-Conversion)
+9. [Coding Standards](https://github.com/cixwow/SwinDP1-Battleships/wiki/Coding-Standards)
