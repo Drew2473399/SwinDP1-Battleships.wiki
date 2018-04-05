@@ -12,4 +12,4 @@ This is a brief design document for the game Battleship written for pass task 3.
 3. [User Interface](https://github.com/cixwow/SwinDP1-Battleships/wiki/User-Interface)
 4. [Gameplay](https://github.com/cixwow/SwinDP1-Battleships/wiki/Gameplay)
 5. [Assets](https://github.com/cixwow/SwinDP1-Battleships/wiki/Assets)
-6. 
+6. [File Names and Descriptions](https://github.com/cixwow/SwinDP1-Battleships/wiki/File-Description)
