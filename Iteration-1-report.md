@@ -25,5 +25,6 @@ What needs to be fixed still?
 The code did not work well after we converted it. 
 
 
-What programs we used?
+What programs did we use?
+
 Visual Studio.
