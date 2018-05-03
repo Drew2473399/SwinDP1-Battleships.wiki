@@ -90,6 +90,8 @@ Merged a fixBranch to the git master holding a working windows C# version of bat
 
 Helped re-iterate lost code.
 
+Assisted in long distance fixing over the week.
+
 Attended Week 8 meeting.
 
 ### Sav:
@@ -113,7 +115,22 @@ Ensured and confirmed completion of iteration 2.
 
 Assisted Brock with documentation.
 
+Finishing up and reintegrating bug fixes.
+
 Working on remaining week 8 tasks.
 
 Attended week 8 meeting.
 
+### Brock:
+
+Tried to resolve issues with GitHub (wasn't pushing all our files)
+
+Helped Sav with computer issues and testing relating to Visual Studio errors.
+
+Worked on passed tasks that need completing (6.1 and 7.1)
+
+Re-fixed the bugs after the GitHub issue was resolved
+
+Pushed fixed game to GitHub.
+
+Attended week 8 meeting.
