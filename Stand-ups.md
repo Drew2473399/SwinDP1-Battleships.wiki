@@ -1,0 +1,83 @@
+## Thursday 19/04 Stand Up:
+
+### Dylan:
+Previously I was working on the Code conversion from VB.net to C#.
+
+I had converted all the available scripts and started working on validating the converted code.
+
+During the week i meet with an unfortunate accident that hindered my work flow.
+
+I was unable to successfully validate all the converted code and we have been given the code by our tutor.
+
+I am now starting on tasks for iteration 2.
+
+
+### Sav:
+Updated the slack for trello.
+
+Updated and fixed the trello for a DAD iteration.
+
+Brainstormed and wrote up tasks for the trello for iteration 2.
+
+Assigned tasks to finish iteration 1, and started on tasks for iteration 2.
+
+Estimated times for tasks and confirmed these with team members.
+
+### Drew:
+Attempted to build and run c# code.
+
+Discussed resolution with team members.
+
+Added fixed code to GitHub.
+
+Attended meeting.
+
+### Brock:
+Attended meeting.
+
+Attempted to build and run c# code.
+
+Discussed resolution with team members.
+
+Added fixed code to GitHub.
+
+Allocated jobs to the members of the team that weren't here.
+
+
+### Abdullah:
+Attend meeting.
+
+Work on some missing document.
+
+Now I am working on Iteration 1 report.
+
+## Thursday 26/04 Stand Up:
+
+### Dylan:
+
+Absent due to illness.
+
+### Sav:
+Attended class and meeting
+
+Did the team report last week for week 6.
+
+Fixed the bug with the shots systems. (now the shot counter doesn't keep going up when you spam click)
+
+Updated Trello.
+
+### Drew:
+
+Attended meeting.
+
+Completed last weeks report.
+
+Moved some stuff around on Trello.
+
+Working on Git.
+
+Fixing bugs.
+
+Trying to solve technical issues.
+
+
