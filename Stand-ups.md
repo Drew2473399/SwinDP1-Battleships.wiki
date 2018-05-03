@@ -80,6 +80,16 @@ Fixing bugs.
 
 Trying to solve technical issues.
 
+### Brock:
+
+### Abdullah:
+
+Finishing iteration 1 report
+
+Start on bug fixing
+
+Updating wiki and trello.
+
 
 ## Thursday 3/05/18 Standup: 
 
@@ -134,3 +144,13 @@ Re-fixed the bugs after the GitHub issue was resolved
 Pushed fixed game to GitHub.
 
 Attended week 8 meeting.
+
+### Abdullah
+
+Attend meeting
+
+Worked on team report
+
+Worked on fixing the bug
+
+Working on personal reports and the wiki
