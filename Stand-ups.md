@@ -83,6 +83,15 @@ Trying to solve technical issues.
 
 ## Thursday 3/05/18 Standup: 
 
+### Dylan:
+Was absent most the week (personal reasons)
+
+Merged a fixBranch to the git master holding a working windows C# version of battleships.
+
+Helped re-iterate lost code.
+
+Attended Week 8 meeting.
+
 ### Sav:
 
 Re-fixing the bug due to code loss.
@@ -92,4 +101,19 @@ Personal unit testing.
 Worked on the wiki.
 
 Worked on the Trello.
+
+Attended Week 8 meeting.
+
+
+### Drew:
+
+Helped resolve issues with GitHub.
+
+Ensured and confirmed completion of iteration 2.
+
+Assisted Brock with documentation.
+
+Working on remaining week 8 tasks.
+
+Attended week 8 meeting.
 
