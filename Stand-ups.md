@@ -81,3 +81,15 @@ Fixing bugs.
 Trying to solve technical issues.
 
 
+## Thursday 3/05/18 Standup: 
+
+### Sav:
+
+Re-fixing the bug due to code loss.
+
+Personal unit testing.
+
+Worked on the wiki.
+
+Worked on the Trello.
+
