@@ -1,8 +1,8 @@
-* ** There were no TO-DO, BUG, or FIX ME comments within the game.**
+* **There were no TO-DO, BUG, or FIX ME comments within the game.**
 
 Completed! Not an issue any longer.
  
-* ** When selecting the position of ships, the location set is two spaces down from the clicked position.**
+* **When selecting the position of ships, the location set is two spaces down from the clicked position.**
 
 Completed! By Drew.
 
